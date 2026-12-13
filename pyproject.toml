@@ -5,17 +5,22 @@ build-backend = "hatchling.build"
 
 [project]
 name = "wthisj"
-version = "0.2.1"
+version = "0.3.1"
+license = "MIT"
+license-files = ["LICENSE", "DISCLAIMER.md"]
 authors = [
   { name="wcfrobert", email="temprobertdev@gmail.com" },
 ]
-description = "wthisj - punching shear calculations in python"
+description = "Educational python tool for exploring punching shear stress"
 readme = "README.md"
 requires-python = ">=3.7"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
+    "Development Status :: 7 - Inactive",
+    "Intended Audience :: Education",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering",
 ]
 dependencies = [
     "numpy>=2.0",
@@ -29,7 +34,8 @@ keywords = [
     "reinforced concrete",
     "punching shear",
     "two way shear",
-    "slab design"
+    "slab design",
+    "educational"
 ]
 
 
