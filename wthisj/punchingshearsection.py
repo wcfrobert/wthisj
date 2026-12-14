@@ -1481,12 +1481,12 @@ class PunchingShearSection:
                         r"${:.2f} \quad in$".format(self.y_centroid),
                         r"${:.1f} \quad in$".format(self.L),
                         r"${:,.0f} \quad in^2$".format(self.A),
-                        r"${:,.0f} \quad in^3$".format(self.Ix),
-                        r"${:,.0f} \quad in^3$".format(self.Iy),
-                        r"${:,.0f} \quad in^2$".format(self.Sx1),
-                        r"${:,.0f} \quad in^2$".format(self.Sx2),
-                        r"${:,.0f} \quad in^2$".format(self.Sy1),
-                        r"${:,.0f} \quad in^2$".format(self.Sy2)]
+                        r"${:,.0f} \quad in^4$".format(self.Ix),
+                        r"${:,.0f} \quad in^4$".format(self.Iy),
+                        r"${:,.0f} \quad in^3$".format(self.Sx1),
+                        r"${:,.0f} \quad in^3$".format(self.Sx2),
+                        r"${:,.0f} \quad in^3$".format(self.Sy1),
+                        r"${:,.0f} \quad in^3$".format(self.Sy2)]
         property_table = go.Table(header_values = ['Parameters', 'Value'],
                                   header_line_color = "black",
                                   header_font_color = "white",
